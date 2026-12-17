@@ -77,11 +77,13 @@ Although a Gunn oscillator can be amplitude-modulated with the bias voltage, a s
 
 ## Observation
 
-*(Include your own table relevant to the experiment.)*
+<img width="1600" height="1067" alt="image" src="https://github.com/user-attachments/assets/621657a8-2d31-4b4d-88ec-6263cf35dbd3" />
+
 
 ## Calculation
 
-*(Include your own calculation relevant to the experiment.)*
+<img width="507" height="691" alt="Screenshot 2026-09-21 122437" src="https://github.com/user-attachments/assets/3d9c4dbe-8e72-4f4c-9337-300c79bb9dcf" />
+
 
 ## Precautions
 
@@ -91,4 +93,4 @@ Although a Gunn oscillator can be amplitude-modulated with the bias voltage, a s
 
 ## Conclusion
 
-*(Write your own.)*
+The V–I characteristics of the Gunn oscillator were studied successfully. The current initially increased with voltage and then decreased over a certain voltage range, showing negative differential resistance (NDR). This characteristic confirms the Gunn effect and demonstrates the principle of microwave oscillation generation using a Gunn diode.
